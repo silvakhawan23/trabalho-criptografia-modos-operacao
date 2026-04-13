@@ -1,0 +1,28 @@
+# Virtual env
+.venv/
+venv/
+
+# Arquivos de dados gerados
+data/input/
+data/output/
+results/figures/
+results/benchmarks.csv
+
+# Arquivos temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+*.sln.docstates
+
+# Sistema
+Thumbs.db
+.DS_Store
